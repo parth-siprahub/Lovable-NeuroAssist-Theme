@@ -1,0 +1,129 @@
+
+> vite_react_shadcn_ts@0.0.0 lint
+> eslint .
+
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/IndianPhoneInput.tsx
+  50:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/doctor/ActiveConsultation.tsx
+   45:54  error    Unexpected any. Specify a different type                                                                                                         @typescript-eslint/no-explicit-any
+   63:58  error    Unexpected any. Specify a different type                                                                                                         @typescript-eslint/no-explicit-any
+   96:8   warning  React Hook useEffect has missing dependencies: 'fetchConsultation' and 'fetchIntakeSummary'. Either include them or remove the dependency array  react-hooks/exhaustive-deps
+  123:61  error    Unexpected any. Specify a different type                                                                                                         @typescript-eslint/no-explicit-any
+  302:21  error    Unexpected any. Specify a different type                                                                                                         @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/doctor/AddPatientModal.tsx
+  47:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/doctor/PreConsultationBrief.tsx
+  11:14  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/badge.tsx
+  29:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/button.tsx
+  47:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/command.tsx
+  24:11  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/form.tsx
+  129:10  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/navigation-menu.tsx
+  111:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/sidebar.tsx
+  636:3  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/sonner.tsx
+  27:19  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/textarea.tsx
+  5:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/components/ui/toggle.tsx
+  37:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/contexts/AuthContext.tsx
+   18:18  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+  108:23  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+  124:6   warning  React Hook useEffect has a missing dependency: 'initialState.hasToken'. Either include it or remove the dependency array        react-hooks/exhaustive-deps
+  156:35  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+  160:35  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+  176:21  error    Unexpected any. Specify a different type                                                                                        @typescript-eslint/no-explicit-any
+  210:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/lib/api.ts
+  35:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  53:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  61:39  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/Login.tsx
+  92:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/SignUp.tsx
+  183:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/admin/AdminDashboard.tsx
+   68:47  error    Unexpected any. Specify a different type                                                                  @typescript-eslint/no-explicit-any
+   88:6   warning  React Hook useEffect has a missing dependency: 'toast'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  108:21  error    Unexpected any. Specify a different type                                                                  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/admin/PatientCheckIn.tsx
+  101:62  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  261:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  306:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  344:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/dashboard/AppointmentConfirmed.tsx
+  79:6  warning  React Hook useEffect has a missing dependency: 'audio'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/dashboard/AppointmentDetails.tsx
+  50:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/dashboard/BookAppointment.tsx
+   62:42  error  Unexpected any. Specify a different type                 @typescript-eslint/no-explicit-any
+   63:56  error  Unexpected any. Specify a different type                 @typescript-eslint/no-explicit-any
+  136:21  error  Unexpected any. Specify a different type                 @typescript-eslint/no-explicit-any
+  169:17  error  'minutes' is never reassigned. Use 'const' instead       prefer-const
+  195:19  error  'minutes' is never reassigned. Use 'const' instead       prefer-const
+  227:11  error  'triageResult' is never reassigned. Use 'const' instead  prefer-const
+  269:21  error  Unexpected any. Specify a different type                 @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/dashboard/Profile.tsx
+  110:6  warning  React Hook useEffect has a missing dependency: 'toast'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/doctor/DoctorSettings.tsx
+  338:62  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/doctor/PatientQueue.tsx
+  81:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/master/AuditLogs.tsx
+  22:14  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/master/ClinicsManagement.tsx
+  79:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  94:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/master/DoctorsManagement.tsx
+   87:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  158:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  191:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/master/FrontDeskManagement.tsx
+   84:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  113:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/src/pages/master/PatientsView.tsx
+   92:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  125:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/sindhu/Projects/DB-API_Integrated_NeuroAssist/frontend/tailwind.config.ts
+  134:13  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+✖ 59 problems (45 errors, 14 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+
